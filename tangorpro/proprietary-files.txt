@@ -14,7 +14,6 @@ product/etc/firmware/music_detector.sound_model_2
 product/etc/firmware/music_detector.sound_model_tflite
 
 # Camera extensions
-product/etc/permissions/androidx.camera.extensions.impl.xml
 product/priv-app/PixelCameraServices/PixelCameraServices.apk;PRESIGNED
 
 # Camera services
@@ -34,7 +33,7 @@ product/priv-app/CastAuthPrebuilt/CastAuthPrebuilt.apk;PRESIGNED
 product/etc/permissions/com.google.android.apps.nest.dockmanager.app.xml
 product/etc/sysconfig/google-nest-hiddenapi-package-whitelist.xml
 product/etc/sysconfig/pixel_docking_experience_2022.xml
-product/priv-app/DockManagerPrebuilt/DockManagerPrebuilt.apk;PRESIGNED
+product/priv-app/DockManagerPrebuilt/DockManagerPrebuilt.apk;PRESIGNED;SKIPAPKCHECKS
 product/priv-app/PrebuiltGmsCore/m/optional/HomegraphPrebuilt.apk:product/priv-app/HomegraphPrebuilt/HomegraphPrebuilt.apk;PRESIGNED
 product/priv-app/PrebuiltGmsCore/m/optional/UsoniaPrebuilt.apk:product/priv-app/UsoniaPrebuilt/UsoniaPrebuilt.apk;PRESIGNED
 
@@ -50,11 +49,6 @@ product/etc/appcompat/compat_framework_overrides.xml
 product/etc/default-permissions/default-permissions_SmartDisplayPrebuilt.xml
 product/etc/permissions/com.google.assistant.hubui.xml
 product/priv-app/SmartDisplayPrebuilt/SmartDisplayPrebuilt.apk;PRESIGNED
-
-# Now Playing
-product/app/NowPlayingPrebuilt/NowPlayingPrebuilt.apk;PRESIGNED
-product/etc/default-permissions/default-permissions_nowplaying.xml
-product/etc/sysconfig/nowplaying_app_26q1.xml
 
 # Permissions
 product/etc/permissions/privapp-permissions-google-p.xml:product/etc/permissions/privapp-permissions-google-p-lineage.xml
@@ -80,9 +74,7 @@ product/etc/sysconfig/pixel_tablet_experience_2023.xml
 
 # Camera extensions
 system_ext/etc/permissions/com.google.android.camera.extensions.xml
-system_ext/etc/permissions/com.google.android.camerax.extensions.xml
 system_ext/framework/com.google.android.camera.extensions.jar
-system_ext/framework/com.google.android.camerax.extensions.jar
 
 # Camera services
 system_ext/app/PersistentBackgroundCameraServices/PersistentBackgroundCameraServices.apk
@@ -153,7 +145,3 @@ vendor/firmware/novatek_ts_fw.bin:recovery/root/vendor/firmware/novatek_ts_fw.bi
 vendor/firmware/novatek_ts_fw_csot.bin:recovery/root/vendor/firmware/novatek_ts_fw_csot.bin
 vendor/firmware/novatek_ts_mp.bin:recovery/root/vendor/firmware/novatek_ts_mp.bin
 vendor/firmware/novatek_ts_mp_csot.bin:recovery/root/vendor/firmware/novatek_ts_mp_csot.bin
-
-# Rust - from CP2A.260705.006
-vendor/bin/dump/dump_modem|f7fc23bd645677e480ae606cd4fdef260791f8d7
-vendor/bin/gpuflag|66a25fb718e328a0085fc952f19db0f21500b7cb
