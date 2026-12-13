@@ -29,6 +29,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     BiometricGs201Overlay \
     CompanionDeviceManagerOverlayTangorpro \
+    DockSetupOverlay \
     FrameworkResOverlayProductTangorpro \
     FrameworkResOverlayTangorpro \
     FrameworkResOverlayVendorTangorpro \

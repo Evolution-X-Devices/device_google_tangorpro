@@ -1,0 +1,14 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+runtime_resource_overlay {
+    name: "DockSetupOverlay",
+    product_specific: true,
+    // Link against DockSetup so its own styles can be used as parents.
+    aaptflags: [
+        "-I",
+        "vendor/google/tangorpro/proprietary/system_ext/priv-app/DockSetup/DockSetup.apk",
+    ],
+}
