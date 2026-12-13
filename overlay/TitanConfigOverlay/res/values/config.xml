@@ -22,6 +22,18 @@
     <!-- If supported and enabled, are dreams activated when asleep and charging? (by default) -->
     <bool name="config_dreamsActivatedOnSleepByDefault">false</bool>
 
+    <!-- Control the behavior when the user short presses the power button.
+            0 - Nothing
+            1 - Go to sleep (doze)
+            2 - Really go to sleep (don't doze)
+            3 - Really go to sleep and go home (don't doze)
+            4 - Go to home
+            5 - Dismiss IME if shown. Otherwise go to home
+            6 - Lock if keyguard enabled. Otherwise go to sleep (doze)
+            7 - Dream if possible. Otherwise go to sleep (doze)
+    -->
+    <integer name="config_shortPressOnPowerBehavior">7</integer>
+
     <!-- If supported and enabled, are dreams enabled while device is stationary and upright?
          (by default) -->
     <bool name="config_dreamsActivatedOnPosturedByDefault">false</bool>
