@@ -4,3 +4,4 @@ type sysfs_pogo_usb, fs_type, sysfs_type;
 type sysfs_touch, fs_type, sysfs_type;
 type sysfs_touch_gti, fs_type, sysfs_type;
 type vendor_touch_dump_file, data_file_type, file_type;
+type vendor_wifi_vendor_data_file, data_file_type, file_type;
