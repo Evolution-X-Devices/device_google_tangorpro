@@ -5,7 +5,7 @@
 -->
 <resources>
     <!-- Summary for sound settings, explaining a few important settings under it [CHAR LIMIT=NONE]-->
-    <string name="sound_dashboard_summary">Ses</string>
+    <string name="sound_dashboard_summary">Ses düzeyi</string>
 
     <!-- Sound: Other sounds: Title for the option enabling charging sounds and vibration. [CHAR LIMIT=50] -->
     <string name="charging_sounds_title">Şarj sesleri</string>

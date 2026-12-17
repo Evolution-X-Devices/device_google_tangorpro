@@ -19,13 +19,4 @@
     <!-- Communal Settings -->
     <!-- Title of the communal settings under Settings > Communal [CHAR LIMIT=30] -->
     <string name="communal_settings_title">હબ મોડ</string>
-
-    <!-- Summary for when to automatically show hub mode (widgets on lockscreen): never  [CHAR LIMIT=100] -->
-    <string name="when_to_show_hubmode_never">ક્યારેય નહીં</string>
-
-    <!-- Summary for when to automatically show hub mode (widgets on lockscreen): charging  [CHAR LIMIT=100] -->
-    <string name="when_to_show_hubmode_charging">ચાર્જ થતું હોય ત્યારે</string>
-
-    <!-- Summary for when to automatically show hub mode (widgets on lockscreen): docked and charging [CHAR LIMIT=100] -->
-    <string name="when_to_show_hubmode_docked">ડૉક કરેલું હોય અને ચાર્જ થતું હોય ત્યારે</string>
 </resources>

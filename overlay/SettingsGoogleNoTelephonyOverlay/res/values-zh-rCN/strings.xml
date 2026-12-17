@@ -7,12 +7,12 @@
     <!-- Tethering controls, item title to go into the tethering settings when USB, Bluetooth and Wifi tethering are available [CHAR LIMIT=25]-->
     <string name="tether_settings_title_all">网络共享</string>
 
-    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
-    <string name="tethering_footer_info">使用网络共享以通过 USB、以太网或蓝牙为其他设备提供互联网连接。</string>
-
     <!-- Summary for Network and Internet settings, explaining it contains wifi and data usage setting [CHAR LIMIT=NONE]-->
     <string name="network_dashboard_summary_no_mobile">WLAN</string>
 
     <!-- Label for non-carrier data usage in data usage screen [CHAR LIMIT=60] -->
     <string name="non_carrier_data_usage">WLAN 流量用量</string>
+
+    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
+    <string name="tethering_footer_info">使用网络共享以通过 USB、以太网或蓝牙为其他设备提供互联网连接。</string>
 </resources>

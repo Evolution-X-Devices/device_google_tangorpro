@@ -8,5 +8,6 @@
     <overlay android:targetPackage="com.google.android.apps.scone"
              android:targetName="SconeCoexCustomizable"
              android:isStatic="true"
-             android:priority="0" />
+             android:priority="0"
+             android:resourcesMap="@xml/overlays" />
 </manifest>

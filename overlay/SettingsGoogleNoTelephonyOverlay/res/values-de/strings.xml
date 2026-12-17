@@ -7,12 +7,12 @@
     <!-- Tethering controls, item title to go into the tethering settings when USB, Bluetooth and Wifi tethering are available [CHAR LIMIT=25]-->
     <string name="tether_settings_title_all">Tethering</string>
 
-    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
-    <string name="tethering_footer_info">Du kannst Tethering verwenden, um andere Geräte über USB, Ethernet oder Bluetooth mit dem Internet zu verbinden.</string>
-
     <!-- Summary for Network and Internet settings, explaining it contains wifi and data usage setting [CHAR LIMIT=NONE]-->
     <string name="network_dashboard_summary_no_mobile">WLAN</string>
 
     <!-- Label for non-carrier data usage in data usage screen [CHAR LIMIT=60] -->
     <string name="non_carrier_data_usage">WLAN-Datennutzung</string>
+
+    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
+    <string name="tethering_footer_info">Du kannst Tethering verwenden, um andere Geräte über USB, Ethernet oder Bluetooth mit dem Internet zu verbinden.</string>
 </resources>

@@ -61,6 +61,9 @@
         <item>com.google.android.googlequicksearchbox/com.google.android.apps.search.widgets.stocks.StocksWidgetReceiver</item>
     </string-array>
 
+    <!-- Whether to show the wifi status (no wifi icon) in the dream overlay status bar. -->
+    <bool name="config_showDreamOverlayWifiStatus">true</bool>
+
     <!-- Flag controlling whether visual query attention detection has been enabled. -->
     <bool name="config_enableVisualQueryAttentionDetection">true</bool>
 

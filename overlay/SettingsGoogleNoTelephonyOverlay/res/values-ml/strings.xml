@@ -7,12 +7,12 @@
     <!-- Tethering controls, item title to go into the tethering settings when USB, Bluetooth and Wifi tethering are available [CHAR LIMIT=25]-->
     <string name="tether_settings_title_all">ടെതറിംഗ്</string>
 
-    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
-    <string name="tethering_footer_info">USB, ഇതർനെറ്റ്, അല്ലെങ്കിൽ Bluetooth വഴി മറ്റ് ഉപകരണങ്ങളിലേക്ക് ഇന്റർനെറ്റ് നൽകാൻ ടെതറിംഗ് ഉപയോഗിക്കുക.</string>
-
     <!-- Summary for Network and Internet settings, explaining it contains wifi and data usage setting [CHAR LIMIT=NONE]-->
     <string name="network_dashboard_summary_no_mobile">വൈഫൈ</string>
 
     <!-- Label for non-carrier data usage in data usage screen [CHAR LIMIT=60] -->
     <string name="non_carrier_data_usage">വൈഫൈ ഡാറ്റാ ഉപയോഗം</string>
+
+    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
+    <string name="tethering_footer_info">USB, ഇതർനെറ്റ്, അല്ലെങ്കിൽ Bluetooth വഴി മറ്റ് ഉപകരണങ്ങളിലേക്ക് ഇന്റർനെറ്റ് നൽകാൻ ടെതറിംഗ് ഉപയോഗിക്കുക.</string>
 </resources>

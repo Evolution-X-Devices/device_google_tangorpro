@@ -7,12 +7,12 @@
     <!-- Tethering controls, item title to go into the tethering settings when USB, Bluetooth and Wifi tethering are available [CHAR LIMIT=25]-->
     <string name="tether_settings_title_all">Internetdelning</string>
 
-    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
-    <string name="tethering_footer_info">Med hjälp av internetdelning kan du dela din internetanslutning med andra enheter via USB, Ethernet eller Bluetooth.</string>
-
     <!-- Summary for Network and Internet settings, explaining it contains wifi and data usage setting [CHAR LIMIT=NONE]-->
     <string name="network_dashboard_summary_no_mobile">Wifi</string>
 
     <!-- Label for non-carrier data usage in data usage screen [CHAR LIMIT=60] -->
     <string name="non_carrier_data_usage">Dataanvändning via wifi</string>
+
+    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
+    <string name="tethering_footer_info">Med hjälp av internetdelning kan du dela din internetanslutning med andra enheter via USB, Ethernet eller Bluetooth.</string>
 </resources>

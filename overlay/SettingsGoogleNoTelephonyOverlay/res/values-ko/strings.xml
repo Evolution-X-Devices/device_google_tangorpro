@@ -7,12 +7,12 @@
     <!-- Tethering controls, item title to go into the tethering settings when USB, Bluetooth and Wifi tethering are available [CHAR LIMIT=25]-->
     <string name="tether_settings_title_all">테더링</string>
 
-    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
-    <string name="tethering_footer_info">테더링을 사용하여 USB, 이더넷 또는 블루투스를 통해 다른 기기에 인터넷을 제공합니다.</string>
-
     <!-- Summary for Network and Internet settings, explaining it contains wifi and data usage setting [CHAR LIMIT=NONE]-->
     <string name="network_dashboard_summary_no_mobile">Wi-Fi</string>
 
     <!-- Label for non-carrier data usage in data usage screen [CHAR LIMIT=60] -->
     <string name="non_carrier_data_usage">Wi-Fi 데이터 사용량</string>
+
+    <!-- Tethering footer info [CHAR LIMIT=NONE]-->
+    <string name="tethering_footer_info">테더링을 사용하여 USB, 이더넷 또는 블루투스를 통해 다른 기기에 인터넷을 제공합니다.</string>
 </resources>
